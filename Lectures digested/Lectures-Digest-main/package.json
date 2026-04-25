@@ -1,0 +1,12 @@
+{
+  "name": "lectures-digest-main",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "rm -rf dist && mkdir dist && cp -r public/* dist/ && cp -r uploads dist/ && echo Static site build complete"
+  },
+  "author": "",
+  "license": "ISC",
+  "description": ""
+}
